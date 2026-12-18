@@ -1,12 +1,12 @@
 {
   "name": "snuggsi",
-  "version": "2024.12.32-703",
+  "version": "2024.12.32-704",
   "lockfileVersion": 3,
   "requires": true,
   "packages": {
     "": {
       "name": "snuggsi",
-      "version": "2024.12.32-703",
+      "version": "2024.12.32-704",
       "cpu": [
         "x64",
         "arm64"
